@@ -27,7 +27,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "@actions/exec": "^1.1.1"
+    "@actions/exec": "^2.0.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
